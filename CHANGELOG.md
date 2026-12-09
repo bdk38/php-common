@@ -14,13 +14,17 @@ As far as possible, we try to adhere to [Symfony guidelines](https://symfony.com
 
 ---
 
-## [3.1.0](https://github.com/crowdsecurity/php-common/releases/tag/v3.1.0) - 2026-12-08
+## [3.1.0](https://github.com/crowdsecurity/php-common/releases/tag/v3.1.0) - 2026-12-09
 [_Compare with previous release_](https://github.com/crowdsecurity/php-common/compare/v3.0.1...v3.1.0)
 
 
 ### Changed
 
 - Allow Symfony 8 packages
+
+### Fixed
+
+- Do not forward the original `Host` header in AppSec requests sent with cURL, as it broke routing behind reverse proxies ([#21](https://github.com/crowdsecurity/php-common/pull/21))
 
 ---
 
